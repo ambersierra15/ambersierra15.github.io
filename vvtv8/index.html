@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vvtv8官网_vvtv8官网在线观看_vvtv8官网影视平台</title>
+<meta name="description" content="vvtv8官网是面向中文用户的在线影视观看平台，提供电影、剧集、综艺、纪录片等丰富内容，支持高清流畅播放与多端同步，每日更新热门片单，带来舒适的观影体验。">
+<meta name="keywords" content="vvtv8官网,在线观看,影视平台,电影,剧集,综艺,纪录片">
+<link rel="canonical" href="https://www.vvtv8.example.com/">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1c3aa8;
+  --brand-light:#e8eeff;
+  --accent:#ff6b3d;
+  --accent-soft:#fff0ea;
+  --ink:#1a2036;
+  --ink-2:#4a5470;
+  --ink-3:#7b849e;
+  --line:#e3e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(30,50,120,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:3px;background:var(--accent);display:inline-block;transform:rotate(45deg)}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink-2);font-weight:500;position:relative;padding:4px 0;transition:color .2s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;border-radius:2px;
+  background:var(--brand);transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.btn{
+  border:0;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:600;
+  border-radius:999px;padding:9px 20px;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:var(--brand-light);color:var(--brand-dark)}
+.btn-ghost:hover{background:#dbe5ff}
+.burger{
+  display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef3ff 0%,#f8f9ff 45%,#fff3ec 100%);
+  padding:clamp(44px,7vw,84px) 0 clamp(40px,6vw,72px);
+}
+.hero::before{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,91,234,.16),transparent 70%);
+}
+.hero::after{
+  content:"";position:absolute;left:-100px;bottom:-140px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,107,61,.14),transparent 70%);
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+  box-shadow:var(--shadow);
+}
+.hero-tag .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(255,107,61,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,107,61,0)}100%{box-shadow:0 0 0 0 rgba(255,107,61,0)}}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.9rem);line-height:1.28;font-weight:800;letter-spacing:-.5px;margin-bottom:16px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-2);max-width:36em;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,40px)}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(28,58,168,.22);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(26,32,54,.82);color:#fff;
+  font-size:.8rem;padding:7px 14px;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* section base */
+section{padding:clamp(48px,7vw,84px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(26px,4vw,42px)}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:10px;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;line-height:1.35;margin-bottom:12px}
+.section-head p{color:var(--ink-2);font-size:.98rem}
+
+/* about / features */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6ff}
+.feature-icon{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.3rem;margin-bottom:16px;
+}
+.feature-card:nth-child(2) .feature-icon{background:var(--accent-soft);color:var(--accent)}
+.feature-card:nth-child(3) .feature-icon{background:#e9f7f1;color:#1a9a6c}
+.feature-card h3{font-size:1.08rem;margin-bottom:8px}
+.feature-card p{font-size:.92rem;color:var(--ink-2)}
+
+/* library / filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.88rem;font-weight:600;
+  padding:8px 18px;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,234,.25)}
+.filter-count{margin-left:auto;font-size:.85rem;color:var(--ink-3)}
+.search-box{
+  display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:6px 6px 6px 16px;flex:1 1 240px;max-width:340px;
+}
+.search-box input{
+  border:0;flex:1;font-family:inherit;font-size:.9rem;outline:none;color:var(--ink);background:transparent;min-width:0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:7px 16px;font-size:.85rem;
+  font-weight:600;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.show-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.show-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.show-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe5f5}
+.show-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.show-card:hover .thumb img{transform:scale(1.06)}
+.badge-type{
+  position:absolute;top:12px;left:12px;background:rgba(47,91,234,.92);color:#fff;font-size:.74rem;
+  font-weight:600;padding:4px 10px;border-radius:8px;
+}
+.show-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.show-body h3{font-size:1.05rem;font-weight:700}
+.show-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.show-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-3)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:5px 12px;font-size:.8rem;font-weight:600;cursor:pointer;font-family:inherit;display:inline-flex;
+  align-items:center;gap:5px;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.like-btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.empty-hint{
+  display:none;text-align:center;padding:50px 0;color:var(--ink-3);font-size:.95rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-hint.show{display:block}
+
+/* news list */
+.news-layout{display:grid;grid-template-columns:1.4fr .6fr;gap:28px;align-items:start}
+.news-list{display:flex;flex-direction:column;gap:16px}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+  display:grid;grid-template-columns:auto 1fr;gap:20px;transition:.25s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c9d6ff}
+.news-date{
+  text-align:center;background:var(--brand-light);color:var(--brand-dark);border-radius:12px;
+  padding:10px 14px;min-width:72px;align-self:start;
+}
+.news-date b{display:block;font-size:1.3rem;line-height:1.1}
+.news-date span{font-size:.76rem;font-weight:600;opacity:.8}
+.news-item h3{font-size:1.02rem;margin-bottom:6px}
+.news-item p{font-size:.9rem;color:var(--ink-2)}
+.news-tag{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.side-panel{
+  background:linear-gradient(160deg,#1f2a52,#2f5bea);color:#fff;border-radius:var(--radius);
+  padding:28px 26px;box-shadow:0 18px 40px rgba(28,58,168,.25);
+}
+.side-panel h3{font-size:1.15rem;margin-bottom:10px}
+.side-panel p{font-size:.9rem;color:rgba(255,255,255,.82);margin-bottom:18px}
+.side-panel ul{display:flex;flex-direction:column;gap:10px;margin-bottom:22px}
+.side-panel li{font-size:.88rem;display:flex;gap:8px;color:rgba(255,255,255,.92)}
+.side-panel li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+.side-panel .btn{width:100%;background:#fff;color:var(--brand-dark)}
+.side-panel .btn:hover{background:var(--brand-light)}
+
+/* guide / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;
+  transition:.25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:2rem;font-weight:800;color:var(--brand-light);line-height:1;display:block;margin-bottom:12px;
+}
+.step h3{font-size:1rem;margin-bottom:8px}
+.step p{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq-wrap{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:18px 22px;display:flex;align-items:center;
+  justify-content:space-between;gap:16px;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:3px solid var(--brand);outline-offset:-3px}
+.faq-q .mark{
+  flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:.92rem;color:var(--ink-2)}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,#1f2a52 0%,#2f5bea 60%,#4b77ff 100%);
+  border-radius:24px;color:#fff;padding:clamp(34px,5vw,56px);text-align:center;
+  box-shadow:0 24px 60px rgba(28,58,168,.3);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin-bottom:12px}
+.cta-band p{color:rgba(255,255,255,.85);max-width:34em;margin:0 auto 24px;font-size:.96rem}
+.cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-band .btn-primary:hover{background:var(--brand-light)}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* footer */
+.site-footer{background:#151b30;color:#b9c1d8;padding:clamp(40px,6vw,64px) 0 28px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+.footer-brand .logo{color:#fff;margin-bottom:12px}
+.footer-brand p{font-size:.88rem;line-height:1.8;max-width:30em}
+.footer-col h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+.footer-col ul{display:flex;flex-direction:column;gap:10px}
+.footer-col a{font-size:.86rem;transition:color .2s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;flex-wrap:wrap;
+  gap:12px;justify-content:space-between;font-size:.8rem;color:#8892ad;
+}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(47,91,234,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,22,42,.55);backdrop-filter:blur(4px);
+  display:flex;align-items:center;justify-content:center;padding:20px;z-index:300;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:30px 28px;max-width:460px;width:100%;
+  transform:translateY(14px);transition:.25s;box-shadow:0 30px 70px rgba(0,0,0,.3);
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.15rem;margin-bottom:10px}
+.modal p{font-size:.92rem;color:var(--ink-2);margin-bottom:20px}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions .btn-ghost{color:var(--ink-2);background:#eff2fa}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual{max-width:560px}
+  .about-grid{grid-template-columns:1fr 1fr}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .news-layout{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:8px 6vw 18px;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(20,30,70,.08);
+    transform:translateY(-12px);opacity:0;pointer-events:none;transition:.25s;
+  }
+  .nav-links.open{transform:translateY(0);opacity:1;pointer-events:auto}
+  .nav-links a{width:100%;padding:12px 0;border-bottom:1px solid #f0f3fa}
+  .nav-links a::after{display:none}
+  .burger{display:flex}
+  .nav-tools .btn-ghost{display:none}
+  .about-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-count{margin-left:0;width:100%}
+  .news-item{grid-template-columns:1fr}
+  .news-date{justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>vvtv8官网</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" type="button" data-scroll="#library">浏览片库</button>
+      <button class="btn btn-primary" type="button" id="shareBtn">分享本站</button>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><span class="pulse" aria-hidden="true"></span>每日更新 · 多端同步</span>
+        <h1 id="heroTitle">vvtv8官网，让每一次打开都成为<em>舒适的观影时刻</em></h1>
+        <p class="lead">vvtv8官网聚合电影、剧集、综艺与纪录片内容，以清晰的分类、流畅的播放和稳定的更新节奏，为中文用户提供轻松顺手的在线观看入口。无论通勤路上还是周末夜晚，都能快速找到想看的那一部。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-scroll="#library">进入片库精选</button>
+          <button class="btn btn-ghost" type="button" data-scroll="#guide">查看观影指南</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,000+</b><span>收录片目</span></div>
+          <div><b>28 类</b><span>内容分类</span></div>
+          <div><b>每日</b><span>更新节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="vvtv8官网影视平台首页展示的影院大屏观影氛围" loading="eager" width="900" height="620">
+        <span class="hero-badge">高清播放 · 内容持续更新</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About vvtv8官网</span>
+        <h2 id="introTitle">一个专注观看体验的影视内容平台</h2>
+        <p>vvtv8官网把“找片快、播放稳、看得清”作为核心目标，从页面结构到内容组织都围绕观看场景展开。平台不追求花哨的包装，而是把分类、搜索、片单与更新提醒做得更顺手，让用户少走弯路，把时间留给内容本身。</p>
+      </div>
+      <div class="about-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">▶</div>
+          <h3>播放流畅稳定</h3>
+          <p>针对不同网络环境做了播放优化，支持清晰度自适应，常见宽带与移动网络下都能获得连贯的观看体验，减少等待与卡顿带来的打断感。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">☰</div>
+          <h3>分类清晰易找</h3>
+          <p>按电影、剧集、综艺、纪录片等维度组织内容，配合标签与搜索建议，用户可以在短时间内完成从“想看什么”到“点开播放”的完整路径。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">↻</div>
+          <h3>更新节奏稳定</h3>
+          <p>热门剧集与综艺保持跟进更新，专题片单结合季节与话题持续调整，vvtv8官网用户可以在资讯区了解近期上新的内容方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">精选片库</span>
+        <h2 id="libraryTitle">按类型与关键词快速找到想看的片目</h2>
+        <p>使用下方筛选与搜索快速定位内容。分类标签为前端即时过滤，输入片名或关键词后点击搜索即可看到对应结果；点按卡片右下角的心形按钮可以记录你的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片库筛选">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或关键词…" aria-label="搜索片名或关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="chip active" type="button" data-cat="all">全部</button>
+        <button class="chip" type="button" data-cat="movie">电影</button>
+        <button class="chip" type="button" data-cat="series">剧集</button>
+        <button class="chip" type="button" data-cat="show">综艺</button>
+        <button class="chip" type="button" data-cat="doc">纪录片</button>
+        <span class="filter-count" id="filterCount">共 6 部内容</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="show-card" data-cat="movie" data-title="长夜灯塔">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="电影《长夜灯塔》海报中的海岸灯塔与夜色光影" loading="lazy" width="700" height="440">
+            <span class="badge-type">电影</span>
+          </div>
+          <div class="show-body">
+            <h3>长夜灯塔</h3>
+            <p>一个关于守望与归来的故事，在海岸线的小镇上缓慢展开。镜头克制，情绪饱满，适合安静的夜晚独自观看。</p>
+            <div class="show-meta">
+              <span>剧情 · 2026</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="series" data-title="城市微光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="剧集《城市微光》中现代城市夜景与楼宇灯光画面" loading="lazy" width="700" height="440">
+            <span class="badge-type">剧集</span>
+          </div>
+          <div class="show-body">
+            <h3>城市微光</h3>
+            <p>六个普通人的都市日常交织成一部群像剧，节奏轻快，台词生活化，适合在通勤或晚饭后一集一集慢慢看。</p>
+            <div class="show-meta">
+              <span>都市 · 全 24 集</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="doc" data-title="山野四季">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="纪录片《山野四季》中的高山雪岭与自然风光" loading="lazy" width="700" height="440">
+            <span class="badge-type">纪录片</span>
+          </div>
+          <div class="show-body">
+            <h3>山野四季</h3>
+            <p>以四季为轴记录山野变化，画面舒展，配乐克制。喜欢自然题材的观众，可以把它当作周末放松的背景影像。</p>
+            <div class="show-meta">
+              <span>自然 · 8 集</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="show" data-title="周末放映室">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="综艺《周末放映室》录制现场的灯光与观众席" loading="lazy" width="700" height="440">
+            <span class="badge-type">综艺</span>
+          </div>
+          <div class="show-body">
+            <h3>周末放映室</h3>
+            <p>轻量访谈与短片展映结合的综艺节目，每期围绕一个生活话题展开，节奏松弛，适合在休息日随手播放。</p>
+            <div class="show-meta">
+              <span>访谈 · 周更</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="movie" data-title="逆风航线">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=70" alt="电影《逆风航线》中飞机掠过云层的航拍画面" loading="lazy" width="700" height="440">
+            <span class="badge-type">电影</span>
+          </div>
+          <div class="show-body">
+            <h3>逆风航线</h3>
+            <p>一段关于选择与坚持的旅程，叙事节奏明快，画面开阔。喜欢励志题材与公路感的观众可以优先关注。</p>
+            <div class="show-meta">
+              <span>冒险 · 2026</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-cat="series" data-title="早餐铺的清晨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="剧集《早餐铺的清晨》里刚出炉的面包与热气" loading="lazy" width="700" height="440">
+            <span class="badge-type">剧集</span>
+          </div>
+          <div class="show-body">
+            <h3>早餐铺的清晨</h3>
+            <p>一间街角早餐铺串联起邻里故事，台词温和，生活气息浓厚。适合在早晨或睡前看一集，节奏不紧不慢。</p>
+            <div class="show-meta">
+              <span>生活 · 全 12 集</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的内容，试试换个关键词或切回“全部”分类。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">更新资讯</span>
+        <h2 id="newsTitle">近期内容动态与观影观察</h2>
+        <p>vvtv8官网的资讯区整理近期上新方向、片单调整与用户关注的观看话题，帮助你在打开平台之前就对内容有大致了解。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-date"><b>03</b><span>12月</span></div>
+            <div>
+              <span class="news-tag">上新</span>
+              <h3>冬季片单更新：温暖系剧集集中上线</h3>
+              <p>随着气温走低，平台在剧集分类中补充了一批生活流与治愈系作品，重点放在节奏舒缓、画面明亮的内容上。相关片目已同步到片库精选，搜索“生活”“治愈”等关键词即可查看。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>28</b><span>11月</span></div>
+            <div>
+              <span class="news-tag">功能</span>
+              <h3>片库筛选优化，分类切换更直接</h3>
+              <p>片库区新增了标签与搜索组合过滤，用户在电影、剧集、综艺、纪录片之间切换时，页面会即时反馈结果数量，减少反复翻页的情况。移动端同时调整了按钮间距，点按更从容。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>21</b><span>11月</span></div>
+            <div>
+              <span class="news-tag">观察</span>
+              <h3>观众更关注“看得舒服”而不是“看得更多”</h3>
+              <p>从近期的内容浏览反馈看，清晰分类、稳定播放和简洁页面成为用户选择在线观看平台时更在意的因素。vvtv8官网会继续在播放体验与内容组织上做减法，把观看过程本身做得更轻。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>14</b><span>11月</span></div>
+            <div>
+              <span class="news-tag">专题</span>
+              <h3>纪录片专题：把镜头交给自然与日常</h3>
+              <p>纪录片分类近期整理了自然、城市与人物三类专题，涵盖山野记录、城市观察与普通人生活切片。专题页内可直接跳转到对应片目，适合按主题连续观看。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="side-panel" aria-label="快速入口">
+          <h3>快速开始观看</h3>
+          <p>如果你刚接触 vvtv8官网，可以从这几个入口开始，几步之内进入播放页面。</p>
+          <ul>
+            <li>在片库精选按分类浏览</li>
+            <li>用搜索框输入片名关键词</li>
+            <li>关注资讯区了解上新方向</li>
+            <li>收藏喜欢的片目便于回看</li>
+          </ul>
+          <button class="btn" type="button" data-scroll="#library">前往片库精选</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观影指南</span>
+        <h2 id="guideTitle">四步完成一次顺畅的观看</h2>
+        <p>无论使用手机还是电脑，vvtv8官网的观看流程都尽量保持简短。下面四个步骤覆盖从进入页面到开始播放的主要环节，第一次使用也能快速上手。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择内容分类</h3>
+          <p>打开首页后，先在片库精选区确定大致方向：电影、剧集、综艺还是纪录片。分类标签会即时更新下方结果。</p>
+        </article>
+        <article class="step">
+          <h3>搜索或浏览片单</h3>
+          <p>如果已有目标片名，直接在搜索框中输入关键词；没有明确目标时，可以顺着片单往下浏览，看封面与简介做选择。</p>
+        </article>
+        <article class="step">
+          <h3>打开内容详情</h3>
+          <p>在卡片上查看类型、年份与集数信息，确认符合预期后再进入播放。简介会帮助你判断节奏与题材是否合适。</p>
+        </article>
+        <article class="step">
+          <h3>调整播放与收藏</h3>
+          <p>播放中可根据网络状况切换清晰度，遇到喜欢的片目点击心形按钮记录偏好，下次回来更容易找到。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于 vvtv8官网 的常见疑问</h2>
+        <p>这里整理了用户在使用过程中问得较多的几个问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">vvtv8官网的内容是免费观看吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台提供的内容以公开浏览与观看为主，用户可以直接进入片库选择片目。部分专题或清晰度选项可能根据内容情况有所不同，具体以页面提示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上观看是否顺畅？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面按移动端优先设计，导航可折叠，片库与卡片会随屏幕宽度自动调整。播放端支持清晰度自适应，建议在稳定网络下观看以获得更连贯的体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库内容是多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>剧集与综艺按更新节奏跟进，电影与纪录片根据内容上线情况补充。资讯区会同步近期上新方向，关注该区域即可第一时间了解片库变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有找到想看的片目怎么办？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先尝试更短的关键词，或切换到“全部”分类后重新搜索。如果仍然没有结果，说明该内容暂未收录，可以关注资讯区了解后续补充情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保存喜欢的片目？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在片库卡片的右下角点击心形按钮即可标记喜欢，按钮会变为已选状态并显示提示。当前标记保存在本地浏览器中，更换设备后需要重新标记。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">现在打开 vvtv8官网，开始今天的观看</h2>
+        <p>清晰的分类、稳定的播放与每日更新的片单，让找片与看片都更省心。把本站加入收藏，下次回来更快进入你关心的内容。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" data-scroll="#library">浏览片库精选</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>vvtv8官网</div>
+        <p>vvtv8官网专注在线观看体验，聚合电影、剧集、综艺与纪录片内容，提供清晰分类与流畅播放，帮助中文用户更轻松地找到想看的片目。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#library">电影片库</a></li>
+          <li><a href="#library">剧集频道</a></li>
+          <li><a href="#library">综艺节目</a></li>
+          <li><a href="#library">纪录片专题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#intro">平台简介</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>关注动态</h4>
+        <ul>
+          <li><a href="#news">上新片单</a></li>
+          <li><a href="#news">专题策划</a></li>
+          <li><a href="#faq">播放说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 vvtv8官网 · 在线观看与影视内容整理</span>
+      <span>页面内容仅用于展示平台服务与观影信息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已准备好。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 平滑滚动 */
+  document.querySelectorAll('[data-scroll]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.querySelector(btn.getAttribute('data-scroll'));
+      if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:document.title, url:url}).catch(function(){});
+    }else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给好友');
+      }).catch(function(){
+        openModal('分享本站','请复制浏览器地址栏中的链接：' + url);
+      });
+    }else{
+      openModal('分享本站','请复制浏览器地址栏中的链接：' + url);
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制未成功，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制未成功，请手动复制地址栏链接');
+    }
+  });
+
+  /* 片库筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.show-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterCount = document.getElementById('filterCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+  var activeKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var title = card.getAttribute('data-title') || '';
+      var text = card.textContent || '';
+      var kwMatch = !activeKeyword || title.indexOf(activeKeyword) > -1 || text.indexOf(activeKeyword) > -1;
+      if(catMatch && kwMatch){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    filterCount.textContent = '共 ' + visible + ' 部内容';
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    activeKeyword = (searchInput.value || '').trim();
+    applyFilter();
+    if(activeKeyword){
+      showToast('已按“' + activeKeyword + '”筛选片库');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === ''){ activeKeyword=''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已加入喜欢列表' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        ans.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 20 + 'px';
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open').forEach(function(item){
+      var ans = item.querySelector('.faq-a');
+      ans.style.maxHeight = ans.scrollHeight + 20 + 'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "vvtv8官网",
+  "alternateName": "vvtv8官网在线观看",
+  "url": "https://www.vvtv8.example.com/",
+  "description": "vvtv8官网是面向中文用户的在线影视观看平台，提供电影、剧集、综艺、纪录片等丰富内容，支持高清流畅播放与多端同步。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.vvtv8.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "vvtv8官网",
+    "url": "https://www.vvtv8.example.com/"
+  }
+}
+</script>
+</body>
+</html>
