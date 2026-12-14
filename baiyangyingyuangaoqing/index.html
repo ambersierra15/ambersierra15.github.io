@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白羊影院高清电影电视剧免费观看_白羊影院在线观看_白羊影院电影电视剧</title>
+<meta name="description" content="白羊影院提供高清电影、电视剧免费观看，片库持续更新，支持多端在线放映与清晰分类筛选，帮助观众快速找到想看的影视作品。">
+<meta name="keywords" content="白羊影院,白羊影院高清电影,白羊影院电视剧,免费观看,在线影视">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#0f9b8e;
+  --main-dark:#0a6f66;
+  --main-soft:#e6f6f4;
+  --accent:#f2a33c;
+  --ink:#17272b;
+  --ink-2:#3c5057;
+  --line:#d9e5e6;
+  --bg:#f4faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,80,90,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none;transition:color .2s}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--main-dark);display:flex;align-items:center;gap:.45rem;
+}
+.logo span.mark{
+  width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--main),var(--accent));
+  display:inline-block;
+}
+.logo small{font-weight:500;font-size:.66rem;color:var(--ink-2);letter-spacing:.16em;display:block;line-height:1}
+nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.42rem .7rem;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:.92rem;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--main-soft);color:var(--main-dark)}
+.nav-list a.active{background:var(--main);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:10px;padding:.4rem .75rem;font-weight:700;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .35rem .28rem .85rem;min-width:210px;
+}
+.search-box input{
+  border:0;background:transparent;flex:1;min-width:0;color:var(--ink);font-size:.9rem;padding:.25rem 0;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--main);color:#fff;border-radius:999px;padding:.32rem .9rem;font-size:.85rem;font-weight:700;
+}
+.search-box button:hover{background:var(--main-dark)}
+.search-hint{width:100%;font-size:.82rem;color:var(--ink-2);min-height:1.2em;padding:0 .4rem}
+.search-hint.ok{color:var(--main-dark)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 12% -10%,#cdf0ea 0,transparent 60%),
+    linear-gradient(180deg,#ffffff,#f0fbf9);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.55rem);line-height:1.28;margin:0 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--main-dark);border-bottom:5px solid rgba(242,163,60,.45)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.3rem;max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(15,155,142,.28)}
+.btn-primary:hover{background:var(--main-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--main-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);color:var(--main-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--main-dark);line-height:1.2}
+.hero-stats li span{font-size:.82rem;color:var(--ink-2)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{padding:.85rem 1rem}
+.hero-card .cap b{display:block;font-size:1rem;margin-bottom:.2rem}
+.hero-card .cap p{margin:0;font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:2.9rem 0}
+.section-head{margin-bottom:1.5rem}
+.section-head h2{
+  font-size:clamp(1.3rem,2.2vw,1.72rem);margin:0 0 .45rem;display:flex;align-items:center;gap:.55rem;
+}
+.section-head h2::before{
+  content:"";width:6px;height:1.15em;border-radius:3px;background:linear-gradient(180deg,var(--main),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-2);max-width:52em}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f7fdfc)}
+
+/* tags */
+.tag-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.86rem;font-weight:600;transition:all .18s ease;
+}
+.tag:hover{border-color:var(--main);color:var(--main-dark)}
+.tag.active{background:var(--main);border-color:var(--main);color:#fff}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe4e0}
+.card img{aspect-ratio:3/4;object-fit:cover;width:100%;background:#e8f1f0}
+.card .body{padding:.8rem .9rem 1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card .body h3{font-size:1rem;margin:0;line-height:1.35}
+.card .body h3 a:hover{text-decoration:underline}
+.card .body p{margin:0;font-size:.84rem;color:var(--ink-2);flex:1}
+.meta-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2)}
+.badge{background:var(--main-soft);color:var(--main-dark);border-radius:6px;padding:.1rem .5rem;font-weight:700}
+.btn-row{display:flex;gap:.5rem;margin-top:.35rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;
+  padding:.28rem .6rem;font-size:.78rem;font-weight:600;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--main);color:var(--main-dark)}
+.mini-btn.liked{background:var(--main);border-color:var(--main);color:#fff}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.25rem;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;background:var(--main-soft);color:var(--main-dark);
+  display:grid;place-items:center;font-size:1.15rem;font-weight:800;margin-bottom:.7rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.05rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.news-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;transition:border-color .2s ease,box-shadow .2s ease;
+}
+.news-list li:hover{border-color:#bfe4e0;box-shadow:var(--shadow)}
+.news-list time{font-size:.8rem;color:var(--main-dark);font-weight:700;white-space:nowrap}
+.news-list .t{flex:1;min-width:200px;font-weight:600}
+.news-list .d{font-size:.86rem;color:var(--ink-2);width:100%}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--main);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);display:block;font-weight:800;color:var(--main);font-size:1.2rem;margin-bottom:.3rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.65rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--main-dark);font-size:1.2rem;font-weight:800;transition:transform .2s ease}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--main-dark),var(--main));
+  color:#fff;border-radius:18px;padding:2.2rem 1.8rem;display:flex;gap:1.5rem;
+  align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{margin:0 0 .4rem;font-size:clamp(1.25rem,2.2vw,1.6rem);color:#fff}
+.cta p{margin:0;opacity:.92;max-width:40em}
+.cta .btn-primary{background:#fff;color:var(--main-dark);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent);color:#1a1206}
+
+/* article */
+.article-cols{display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem}
+.article-cols article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.6rem}
+.article-cols article h3{margin-top:1.2rem;font-size:1.08rem}
+.article-cols article p{color:var(--ink-2);margin:.5rem 0}
+.aside-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;height:fit-content}
+.aside-box h3{margin:0 0 .6rem;font-size:1rem}
+.aside-box ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem}
+.aside-box li{margin-bottom:.4rem}
+
+/* footer */
+.site-footer{background:#0e2b2a;color:#c7dcda;padding:2.4rem 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.42rem}
+.site-footer a{color:#a9c9c7}
+.site-footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#8fb0ae}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#11302f;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--main-dark);font-size:1.1rem;
+  box-shadow:var(--shadow);display:none;z-index:150;font-weight:800;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--main);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.2rem 0 2.4rem}
+  .article-cols{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;margin-left:auto}
+  nav{width:100%;order:3;display:none}
+  nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  .nav-list a{padding:.6rem .9rem;border-radius:10px}
+  .search-box{order:2;width:100%;min-width:0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.6rem 1.2rem}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="白羊影院首页">
+        <span class="mark" aria-hidden="true"></span>
+        <span>白羊影院<small>WHITE RAM CINEMA</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      <nav id="mainNav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a href="#hot" class="active">热播片库</a></li>
+          <li><a href="#feature">观影特色</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索片名 / 剧集 / 类型" aria-label="搜索影视作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>白羊影院：<em>高清电影</em>与电视剧免费观看的清爽选择</h1>
+        <p class="lead">白羊影院专注收录高画质电影与热门电视剧，按类型、地区、年份清晰分类，桌面与手机端一致呈现。片库每日整理更新，想看什么直接搜，页面轻快、播放顺畅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览热播片库</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>8600+</strong><span>影视条目</span></li>
+          <li><strong>1080P</strong><span>主流清晰度</span></li>
+          <li><strong>每日</strong><span>多轮更新</span></li>
+          <li><strong>4.8 / 5</strong><span>用户口碑评分</span></li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="白羊影院影厅银幕与观众席，展示高清电影放映场景" loading="lazy">
+        <div class="cap">
+          <b>今日主推 · 高原之光</b>
+          <p>纪录片式叙事，横跨四季的山地故事，4K 版本已上线白羊影院片库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白羊影院热播片库</h2>
+        <p>以下片单由白羊影院编辑团队按近期观看热度与口碑综合排序，可使用下方标签快速筛选类型，也可以直接在页顶搜索框输入片名。</p>
+      </div>
+
+      <div class="tag-bar" id="tagBar" role="group" aria-label="类型筛选">
+        <button class="tag active" data-cat="all">全部</button>
+        <button class="tag" data-cat="movie">电影</button>
+        <button class="tag" data-cat="tv">电视剧</button>
+        <button class="tag" data-cat="doc">纪录片</button>
+        <button class="tag" data-cat="anime">动画</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="movie" data-title="高原之光">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=500&q=70" alt="高原之光电影海报风格画面，云雾山峦与晨光" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">高原之光</a></h3>
+            <p>一支地质队在雪线之上记录四季，人与自然在沉默中彼此试探。</p>
+            <div class="meta-row"><span class="badge">电影</span><span>2026</span><span>1080P</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="128">赞 128</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tv" data-title="长街十九号">
+          <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=500&q=70" alt="长街十九号电视剧剧照风格，夜晚城市街道灯光" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">长街十九号</a></h3>
+            <p>老城改造里的三代人，围绕一间修表铺展开的三十六集家庭群像剧。</p>
+            <div class="meta-row"><span class="badge">电视剧</span><span>36集</span><span>高清</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="347">赞 347</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="潮汐日历">
+          <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=500&q=70" alt="潮汐日历纪录片画面，海岸线与涨落的海水" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">潮汐日历</a></h3>
+            <p>跟随六位渔民记录十二次潮汐，一部关于海与时间节奏的纪录片。</p>
+            <div class="meta-row"><span class="badge">纪录片</span><span>6集</span><span>4K</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="96">赞 96</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime" data-title="纸灯行者">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=500&q=70" alt="纸灯行者动画画面，暖光灯笼与夜色" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">纸灯行者</a></h3>
+            <p>手绘质感的长篇动画，讲述提灯少年穿越一座会记住名字的城。</p>
+            <div class="meta-row"><span class="badge">动画</span><span>2025</span><span>1080P</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="215">赞 215</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-title="北风第七日">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=500&q=70" alt="北风第七日电影画面，荒原公路与低垂天空" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">北风第七日</a></h3>
+            <p>一条公路、一辆旧车、七个未寄出的地址，公路片每年冬季重映。</p>
+            <div class="meta-row"><span class="badge">电影</span><span>2024</span><span>1080P</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="184">赞 184</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tv" data-title="深夜电台 FM88">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=500&q=70" alt="深夜电台剧集画面，录音棚调音台与耳机" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">深夜电台 FM88</a></h3>
+            <p>都市轻悬疑剧集，深夜节目里每一通来电都藏着一个未解之谜。</p>
+            <div class="meta-row"><span class="badge">电视剧</span><span>24集</span><span>高清</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="402">赞 402</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="街角的面点铺">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=70" alt="街角的面点铺纪录片画面，手工面包与蒸笼热气" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">街角的面点铺</a></h3>
+            <p>清晨四点的城市，八家小店用面粉和柴火讲述普通人的坚持。</p>
+            <div class="meta-row"><span class="badge">纪录片</span><span>4集</span><span>1080P</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="73">赞 73</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime" data-title="云上邮局">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=500&q=60" alt="云上邮局动画画面，云层与空中信箱" loading="lazy">
+          <div class="body">
+            <h3><a href="#top">云上邮局</a></h3>
+            <p>治愈系短篇合集，每集以一封无法投递的信开始，最终都抵达。</p>
+            <div class="meta-row"><span class="badge">动画</span><span>12集</span><span>高清</span></div>
+            <div class="btn-row">
+              <button class="mini-btn like-btn" type="button" data-base="158">赞 158</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;margin-top:1.2rem;color:var(--ink-2)">没有找到匹配的影片，试试更短的关键词，例如「光」「电台」或「铺」。</p>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么观众选择白羊影院</h2>
+        <p>白羊影院围绕“看得清、找得快、看得住”三个朴素的诉求打磨体验，让在线观影回到内容本身。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>画质分层清晰</h3>
+          <p>同一部影片提供标清、高清与超清多档码率，网络波动时自动切换，字幕与音轨可独立选择，避免卡顿与错位。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">搜</div>
+          <h3>片库检索直观</h3>
+          <p>按片名、导演、年份与类型多条件组合检索，搜索结果即时刷新，历史记录保留在本机，不用反复输入关键词。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">续</div>
+          <h3>断点续播记忆</h3>
+          <p>追剧进度自动记录，换设备登录后仍可继续观看；剧集列表与观看进度同步标记，回看不再从头开始。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">屏</div>
+          <h3>多端自适应</h3>
+          <p>手机、平板与桌面浏览器共享同一套页面逻辑，比例布局随屏幕宽度伸缩，横竖屏切换不丢失播放位置。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">整</div>
+          <h3>片单持续整理</h3>
+          <p>每年按季度整理主题片单，如冬季公路片、家庭群像剧、手绘动画合集，帮助观众把零散观看串成线索。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">安</div>
+          <h3>观看环境干净</h3>
+          <p>播放页尽量减少干扰元素，正文与推荐位分层排布，弹层可一键关闭，专注观看时不被打断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白羊影院影视资讯</h2>
+        <p>片库动态、更新说明与选片观察，帮助观众了解近期值得打开的内容。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-12-02">2026-12-02</time>
+          <span class="t">《高原之光》超清版上线白羊影院，新增导演解说音轨</span>
+          <span class="d">本次更新补充了三十七分钟的幕后访谈，并修正了原版中三处字幕时间轴偏移。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <span class="t">冬季片单公布：公路电影与家庭群像剧成为主题</span>
+          <span class="d">片单共收录四十二部作品，涵盖六部纪录片与九部剧集，按“久别”“归途”“重聚”三组归类。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-21">2026-11-21</time>
+          <span class="t">白羊影院剧集页改版，进度条与分集列表可折叠</span>
+          <span class="d">新版剧集页把分集列表移入可折叠区域，手机端首屏有效内容面积提升约三成。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-14">2026-11-14</time>
+          <span class="t">《深夜电台 FM88》完结篇上线，观众评分升至 9.1</span>
+          <span class="d">完结篇播出后，该剧在平台内的回看率提高，第二季制作信息已进入筹备阶段。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026-11-05</time>
+          <span class="t">动画专区新增手绘修复批次，老作品细节更清楚</span>
+          <span class="d">修复批次共二十四部，重点处理了原版扫描带来的颗粒噪点与色彩偏灰问题。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白羊影院观看指南</h2>
+        <p>第一次使用不必摸索，按下面四步即可完成从找片到继续追剧的完整流程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定想看的方向</h3>
+          <p>如果不确定具体片名，先在类型标签里点选“电影”或“电视剧”，页面会立即筛选出对应条目，缩小选择范围。</p>
+        </div>
+        <div class="step">
+          <h3>用搜索精准定位</h3>
+          <p>在页顶搜索框输入片名关键词，例如“光”或“电台”，结果实时更新；可用两三个字作为起点再逐步精确。</p>
+        </div>
+        <div class="step">
+          <h3>挑选清晰度与字幕</h3>
+          <p>进入播放页后先查看可用清晰度，移动网络建议选择高清档；字幕与音轨在设置面板中切换，立即生效。</p>
+        </div>
+        <div class="step">
+          <h3>保留下次继续看</h3>
+          <p>点击卡片上的收藏按钮，作品会进入个人片单；中途退出后进度自动保存，下次打开直接续播。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把想看的片单先存起来</h2>
+          <p>收藏夹支持分类查看，觉得不错就点一下收藏；喜欢的内容也可以点个赞，帮助我们整理下一轮热播排序。</p>
+        </div>
+        <a class="btn btn-primary" href="#hot">返回片库挑选</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于白羊影院的片库与选片逻辑</h2>
+        <p>白羊影院的内容整理并非简单堆叠，而是围绕可看性、完整度与版本质量三项标准长期维护。</p>
+      </div>
+      <div class="article-cols">
+        <article>
+          <h3>一、片库结构：按作品形态而非热门程度划分</h3>
+          <p>片库的顶层结构保持稳定，只分电影、电视剧、纪录片、动画四大类。这样做的原因很直接：观众打开页面时，最先想解决的问题往往是“我今晚想看一部电影，还是追两集剧”。白羊影院不把热门榜单做成唯一入口，而是让分类与热度并行，热度用于排序，分类用于定位。</p>
+          <h3>二、版本质量：清晰度、字幕与音轨同步维护</h3>
+          <p>一部作品在不同时期会有不同版本，可能出现字幕错位、音画不同步、片尾被裁剪等情况。白羊影院在收录时同步登记版本信息，标注清晰度与字幕语言，更新时优先替换存在明显问题的版本。对于纪录片与动画，修复版与原版的差异会在条目说明里写明，避免观众重复打开同一内容。</p>
+          <h3>三、更新节奏：每日多轮巡检而非一次性上线</h3>
+          <p>平台每天安排多轮巡检，重点检查新上线条目的播放稳定性、剧集分集顺序与关联跳转是否符合预期。电视剧尤其需要耐心，一部三十六集的作品在上线周期内可能经历分集调整、补集与完结标记更新，这些变化都会体现在条目页上。</p>
+          <h3>四、观看体验：把选择权交回观众</h3>
+          <p>播放页尽量不放置强制元素，设置面板收纳了清晰度、字幕、音轨与画面比例等常用选项。手机会把控制条压缩到角落，保持画面完整；桌面端则保留完整信息栏。白羊影院相信，好的观影平台不是让观众记住更多按钮，而是让观众忘了自己正在使用平台。</p>
+          <h3>五、内容生态：观众反馈参与排序</h3>
+          <p>点赞与收藏会作为排序的辅助信号，但不做过度权重。我们希望被更多人看见的是经得起重看的内容，而不是一时被刷出来的数字。每季度整理一次主题片单，也会参考观众在条目页留下的观看偏好。</p>
+        </article>
+        <aside class="aside-box">
+          <h3>编辑团队推荐口径</h3>
+          <ul>
+            <li>优先保证影片完整播放，不擅自裁切片尾。</li>
+            <li>同一作品的多版本信息必须可区分。</li>
+            <li>分类标签宁少勿乱，避免过度分类。</li>
+            <li>推荐位每周轮换，保留足够多样性。</li>
+            <li>对观众反馈保持回应，但不做标题党。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>白羊影院常见问题</h2>
+        <p>关于网址栏目、播放设置与个人片单的常见疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">白羊影院需要注册才能看电影吗？</button>
+          <div class="faq-a">浏览片库、查看条目信息与试看片段不需要注册。收藏片单、同步观看进度属于个人功能，建议使用本机保存的方式，进度记录会更稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一部电视剧的分集顺序会有变化？</button>
+          <div class="faq-a">部分剧集在播出期间会调整集数编排，或补入特别篇。白羊影院会在条目页标注更新日期与当前总集数，遇到顺序疑问可以刷新页面获取最新信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上播放卡顿可以怎么处理？</button>
+          <div class="faq-a">建议先在清晰度设置中降到高清档，关闭后台其他占用网络的程序；如果使用移动网络，切换到稳定的无线网络通常能明显改善播放流畅度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">字幕和音轨如何切换？</button>
+          <div class="faq-a">在播放页右侧或右下角的设置面板中选择字幕语言与音轨编号，切换即时生效，无需重新加载整部影片。外语纪录片建议同时确认字幕同步偏移。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的影片会一直保留吗？</button>
+          <div class="faq-a">收藏记录保存在本机浏览器中，清理缓存或更换设备后可能不再显示。片库更新以条目页信息为准，收藏只是便于回访的标记，不构成长期承诺。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈某部影片播放异常？</button>
+          <div class="faq-a">记录下片名、清晰度档位与出现异常的时间点，通过页脚的联系方式反馈。我们会安排巡检，优先处理影响完整观看的问题。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>白羊影院</h3>
+        <p>白羊影院是一个面向普通观众的在线影视整理站点，提供高清电影与电视剧的分类浏览、搜索与片单整理服务，页面轻量，适配手机与桌面浏览。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">热播片库</a></li>
+          <li><a href="#feature">观影特色</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>片库分类</h3>
+        <ul>
+          <li><a href="#hot">电影在线观看</a></li>
+          <li><a href="#hot">电视剧全集高清</a></li>
+          <li><a href="#hot">纪录片专区</a></li>
+          <li><a href="#hot">动画与短片</a></li>
+          <li><a href="#top">白羊影院首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 白羊影院 · 高清电影电视剧免费观看 · 页面内容仅用于影视信息整理与展示
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer=null;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+      if(window.innerWidth<=768){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 标签筛选 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags=Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var q=currentQuery.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var okCat=(currentCat==='all'||c.dataset.cat===currentCat);
+      var okQuery=(!q)||c.dataset.title.toLowerCase().indexOf(q)>-1;
+      var show=okCat&&okQuery;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+    return visible;
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      currentCat=t.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery=input.value;
+    var n=applyFilter();
+    if(currentQuery.trim()===''){
+      hint.textContent='';hint.classList.remove('ok');
+    }else{
+      hint.textContent='共匹配 '+n+' 部与「'+currentQuery.trim()+'」相关的作品';
+      hint.classList.toggle('ok',n>0);
+      if(n===0){hint.textContent='未找到「'+currentQuery.trim()+'」，请尝试更短的片名关键词';}
+    }
+  }
+  input.addEventListener('input',doSearch);
+  searchBtn.addEventListener('click',function(){
+    doSearch();
+    document.getElementById('hot').scrollIntoView({behavior:'smooth'});
+  });
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();document.getElementById('hot').scrollIntoView({behavior:'smooth'});}});
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.base,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        btn.textContent='赞 '+n;
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        btn.textContent='赞 '+n;
+      }
+      btn.dataset.base=n;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      toast(on?'已加入片单收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"白羊影院",
+  "url":"https://www.baiyangcinema.example/",
+  "description":"白羊影院提供高清电影、电视剧免费观看，片库持续更新，支持多端在线放映与清晰分类筛选。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.baiyangcinema.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"白羊影院",
+    "description":"在线影视整理与观影服务平台"
+  }
+}
+</script>
+</body>
+</html>
